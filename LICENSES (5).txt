@@ -1,0 +1,135 @@
+Nova Canvas model library - licences and sources
+Every model here is CC0 1.0 Universal (public domain) from Poly Pizza: free for any use,
+commercial included, with no attribution required. The source page is recorded anyway.
+
+- models/animals_a.glb
+  serves: cow
+  licence: CC0 1.0 Universal (public domain)
+  source: https://poly.pizza/m/26zM1outCr
+  sha256: aa0dfbd619bc14838b48f6db02a56c2ee96f055930d957fcc5ef63af567b21ce
+
+- models/animals_b.glb
+  serves: unused spare
+  licence: CC0 1.0 Universal (public domain)
+  source: https://poly.pizza/m/4k2s68UrSg
+  sha256: 3d500fac3e7dcbe405a57c07d703936d8037831badf7362fe7254529457d54de
+
+- models/animals_c.glb
+  serves: unused spare
+  licence: CC0 1.0 Universal (public domain)
+  source: https://poly.pizza/m/5XSc2Fka3F
+  sha256: 5bdb18da23e114c717a8739e7defc75b6bf3d1dd54e928c141a0286bf14aa4a8
+
+- models/animals_d.glb
+  serves: unused spare
+  licence: CC0 1.0 Universal (public domain)
+  source: https://poly.pizza/m/bEdE4rmZy9
+  sha256: 18e866e6ea2789701d0c1948bcedabe10dd0065507e15a1721d81b6fe61606b1
+
+- models/animals_e.glb
+  serves: bird
+  licence: CC0 1.0 Universal (public domain)
+  source: https://poly.pizza/m/czsz9Baw86
+  sha256: a5f3a720efcec68d34afd1677b6e30a7d7577aeb020ace127f561ad3527ab2e2
+
+- models/animals_f.glb
+  serves: horse
+  licence: CC0 1.0 Universal (public domain)
+  source: https://poly.pizza/m/qvTrSG9pZF
+  sha256: fae7a7ec91e0d6a33554efb896fac9c4e8c632644183bcb8cc962f673d3ce609
+
+- models/animals_g.glb
+  serves: dog
+  licence: CC0 1.0 Universal (public domain)
+  source: https://poly.pizza/m/wcWiuEqwzq
+  sha256: a1e107ec4c2c62ce8cad86f750a7f6f9f2065c691dc6f88fce39667d3f4877eb
+
+- models/animals_h.glb
+  serves: unused spare
+  licence: CC0 1.0 Universal (public domain)
+  source: https://poly.pizza/m/y4wdQpg767
+  sha256: 9cbd4f1e12f85024126eab6a2c5706c099196df1a10db74e6c8b67bac3fff54a
+
+- models/furniture_a.glb
+  serves: unused spare
+  licence: CC0 1.0 Universal (public domain)
+  source: https://poly.pizza/m/UfKvrZBK6C
+  sha256: 0f1a9180dbe0dc4116fa17b9b03e6002f75110e2a0f4ed0ff20a40b384240a76
+
+- models/furniture_b.glb
+  serves: chair
+  licence: CC0 1.0 Universal (public domain)
+  source: https://poly.pizza/m/iMNqRzPwwe
+  sha256: bdc6aeeb64524bbdccba2f079e6485e2a372aed1c428d976d5da67aadcf18b7a
+
+- models/furniture_c.glb
+  serves: table
+  licence: CC0 1.0 Universal (public domain)
+  source: https://poly.pizza/m/rAEBvfb1FT
+  sha256: fd3c98a8293913697b3942d74897263d27352bd1ec4513aa3489f6e1470e59f9
+
+- models/people_a.glb
+  serves: elder
+  licence: CC0 1.0 Universal (public domain)
+  source: https://poly.pizza/m/1ryiVvZIfD
+  sha256: f34562615fefd8f4de1b4a55f75e2cf3e86761c28e14abda86846c9fe682a90c
+
+- models/people_b.glb
+  serves: child
+  licence: CC0 1.0 Universal (public domain)
+  source: https://poly.pizza/m/9kF7eTDbhO
+  sha256: 97a4e8c5e93b5c4f68b25e5240f308aa81ff4ae487b750e62f13e02c338d73e8
+
+- models/people_c.glb
+  serves: playing man
+  licence: CC0 1.0 Universal (public domain)
+  source: https://poly.pizza/m/OF8rWAO1gC
+  sha256: af7709e5ea4d736fa179315aca024682f051c7682942e8b1e574c54b7569f87b
+
+- models/people_d.glb
+  serves: unused spare
+  licence: CC0 1.0 Universal (public domain)
+  source: https://poly.pizza/m/Q0ZWVssZCg
+  sha256: dc7df99bac13937e51c504c623aa663a22969b0d9a0cf174b5fba0485973b4da
+
+- models/people_e.glb
+  serves: woman
+  licence: CC0 1.0 Universal (public domain)
+  source: https://poly.pizza/m/nIItLV9nxS
+  sha256: a6522fe53d15de21130a957d1bf2b8a9a58d4e4e9a12af646645b667a9bb2d17
+
+- models/people_f.glb
+  serves: man
+  licence: CC0 1.0 Universal (public domain)
+  source: https://poly.pizza/m/qJ2gsTUBHL
+  sha256: a2212729826b718e59e698211ed3951c22459b48733b1ee6a24fac0abf74dca8
+
+- models/vehicles_a.glb
+  serves: boat
+  licence: CC0 1.0 Universal (public domain)
+  source: https://poly.pizza/m/BgSZXwmm7k
+  sha256: dd0d959f66c058e2afcfc01227f80b83347b5105d324690596a0c0eb6e65fb95
+
+- models/vehicles_b.glb
+  serves: unused spare
+  licence: CC0 1.0 Universal (public domain)
+  source: https://poly.pizza/m/BwwnUrWGmV
+  sha256: 2ad6705f58bae2acf806eddb28acd9fc2ff6dc65a726575be5c180631b3132d0
+
+- models/vehicles_c.glb
+  serves: unused spare
+  licence: CC0 1.0 Universal (public domain)
+  source: https://poly.pizza/m/cIzO4MBPqI
+  sha256: 797c86a5d558e543a623b7e963982f2c447941d79eeff19ee5ac77a4f02dc8ea
+
+- models/vehicles_d.glb
+  serves: truck
+  licence: CC0 1.0 Universal (public domain)
+  source: https://poly.pizza/m/cXw6oiFtZ8
+  sha256: a5d107b5b06f8ca2d8d7e66ae6309f2e1a25cac577c5db8ebb661b3f0ca5ed8f
+
+- models/vehicles_e.glb
+  serves: car
+  licence: CC0 1.0 Universal (public domain)
+  source: https://poly.pizza/m/qn4grQgHm8
+  sha256: 9d6b2e33af0d37bf42b2e7af850949f4efd0ddbb9a88077812d152d8b4c1c3eb
