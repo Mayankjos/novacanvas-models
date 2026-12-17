@@ -1,0 +1,311 @@
+{
+ "version": 1,
+ "count": 22,
+ "note": "Bundled in the app and also downloadable",
+ "models": [
+  {
+   "file": "models/animals_a.glb",
+   "bytes": 1028584,
+   "sha256": "aa0dfbd619bc14838b48f6db02a56c2ee96f055930d957fcc5ef63af567b21ce",
+   "serves": [
+    "cow"
+   ],
+   "names_hi": [
+    "गाय"
+   ],
+   "names_en": [
+    "cow"
+   ],
+   "licence": "CC0 1.0 Universal (public domain)",
+   "source": "https://poly.pizza/m/26zM1outCr"
+  },
+  {
+   "file": "models/animals_b.glb",
+   "bytes": 213880,
+   "sha256": "3d500fac3e7dcbe405a57c07d703936d8037831badf7362fe7254529457d54de",
+   "serves": [],
+   "names_hi": [],
+   "names_en": [],
+   "licence": "CC0 1.0 Universal (public domain)",
+   "source": "https://poly.pizza/m/4k2s68UrSg"
+  },
+  {
+   "file": "models/animals_c.glb",
+   "bytes": 331280,
+   "sha256": "5bdb18da23e114c717a8739e7defc75b6bf3d1dd54e928c141a0286bf14aa4a8",
+   "serves": [],
+   "names_hi": [],
+   "names_en": [],
+   "licence": "CC0 1.0 Universal (public domain)",
+   "source": "https://poly.pizza/m/5XSc2Fka3F"
+  },
+  {
+   "file": "models/animals_d.glb",
+   "bytes": 1109444,
+   "sha256": "18e866e6ea2789701d0c1948bcedabe10dd0065507e15a1721d81b6fe61606b1",
+   "serves": [],
+   "names_hi": [],
+   "names_en": [],
+   "licence": "CC0 1.0 Universal (public domain)",
+   "source": "https://poly.pizza/m/bEdE4rmZy9"
+  },
+  {
+   "file": "models/animals_e.glb",
+   "bytes": 207308,
+   "sha256": "a5f3a720efcec68d34afd1677b6e30a7d7577aeb020ace127f561ad3527ab2e2",
+   "serves": [
+    "bird"
+   ],
+   "names_hi": [
+    "चिड़िया"
+   ],
+   "names_en": [
+    "bird"
+   ],
+   "licence": "CC0 1.0 Universal (public domain)",
+   "source": "https://poly.pizza/m/czsz9Baw86"
+  },
+  {
+   "file": "models/animals_f.glb",
+   "bytes": 1108124,
+   "sha256": "fae7a7ec91e0d6a33554efb896fac9c4e8c632644183bcb8cc962f673d3ce609",
+   "serves": [
+    "horse"
+   ],
+   "names_hi": [
+    "घोड़ा"
+   ],
+   "names_en": [
+    "horse"
+   ],
+   "licence": "CC0 1.0 Universal (public domain)",
+   "source": "https://poly.pizza/m/qvTrSG9pZF"
+  },
+  {
+   "file": "models/animals_g.glb",
+   "bytes": 927536,
+   "sha256": "a1e107ec4c2c62ce8cad86f750a7f6f9f2065c691dc6f88fce39667d3f4877eb",
+   "serves": [
+    "dog"
+   ],
+   "names_hi": [
+    "कुत्ता"
+   ],
+   "names_en": [
+    "dog"
+   ],
+   "licence": "CC0 1.0 Universal (public domain)",
+   "source": "https://poly.pizza/m/wcWiuEqwzq"
+  },
+  {
+   "file": "models/animals_h.glb",
+   "bytes": 851196,
+   "sha256": "9cbd4f1e12f85024126eab6a2c5706c099196df1a10db74e6c8b67bac3fff54a",
+   "serves": [],
+   "names_hi": [],
+   "names_en": [],
+   "licence": "CC0 1.0 Universal (public domain)",
+   "source": "https://poly.pizza/m/y4wdQpg767"
+  },
+  {
+   "file": "models/furniture_a.glb",
+   "bytes": 115760,
+   "sha256": "0f1a9180dbe0dc4116fa17b9b03e6002f75110e2a0f4ed0ff20a40b384240a76",
+   "serves": [],
+   "names_hi": [],
+   "names_en": [],
+   "licence": "CC0 1.0 Universal (public domain)",
+   "source": "https://poly.pizza/m/UfKvrZBK6C"
+  },
+  {
+   "file": "models/furniture_b.glb",
+   "bytes": 13360,
+   "sha256": "bdc6aeeb64524bbdccba2f079e6485e2a372aed1c428d976d5da67aadcf18b7a",
+   "serves": [
+    "chair"
+   ],
+   "names_hi": [
+    "कुर्सी"
+   ],
+   "names_en": [
+    "chair"
+   ],
+   "licence": "CC0 1.0 Universal (public domain)",
+   "source": "https://poly.pizza/m/iMNqRzPwwe"
+  },
+  {
+   "file": "models/furniture_c.glb",
+   "bytes": 46168,
+   "sha256": "fd3c98a8293913697b3942d74897263d27352bd1ec4513aa3489f6e1470e59f9",
+   "serves": [
+    "table"
+   ],
+   "names_hi": [
+    "मेज़"
+   ],
+   "names_en": [
+    "table"
+   ],
+   "licence": "CC0 1.0 Universal (public domain)",
+   "source": "https://poly.pizza/m/rAEBvfb1FT"
+  },
+  {
+   "file": "models/people_a.glb",
+   "bytes": 446324,
+   "sha256": "f34562615fefd8f4de1b4a55f75e2cf3e86761c28e14abda86846c9fe682a90c",
+   "serves": [
+    "elder"
+   ],
+   "names_hi": [
+    "बुज़ुर्ग"
+   ],
+   "names_en": [
+    "elder"
+   ],
+   "licence": "CC0 1.0 Universal (public domain)",
+   "source": "https://poly.pizza/m/1ryiVvZIfD"
+  },
+  {
+   "file": "models/people_b.glb",
+   "bytes": 1379768,
+   "sha256": "97a4e8c5e93b5c4f68b25e5240f308aa81ff4ae487b750e62f13e02c338d73e8",
+   "serves": [
+    "child"
+   ],
+   "names_hi": [
+    "बच्चा"
+   ],
+   "names_en": [
+    "child"
+   ],
+   "licence": "CC0 1.0 Universal (public domain)",
+   "source": "https://poly.pizza/m/9kF7eTDbhO"
+  },
+  {
+   "file": "models/people_c.glb",
+   "bytes": 329976,
+   "sha256": "af7709e5ea4d736fa179315aca024682f051c7682942e8b1e574c54b7569f87b",
+   "serves": [
+    "playing man"
+   ],
+   "names_hi": [
+    "खेलता आदमी"
+   ],
+   "names_en": [
+    "playing man"
+   ],
+   "licence": "CC0 1.0 Universal (public domain)",
+   "source": "https://poly.pizza/m/OF8rWAO1gC"
+  },
+  {
+   "file": "models/people_d.glb",
+   "bytes": 747672,
+   "sha256": "dc7df99bac13937e51c504c623aa663a22969b0d9a0cf174b5fba0485973b4da",
+   "serves": [],
+   "names_hi": [],
+   "names_en": [],
+   "licence": "CC0 1.0 Universal (public domain)",
+   "source": "https://poly.pizza/m/Q0ZWVssZCg"
+  },
+  {
+   "file": "models/people_e.glb",
+   "bytes": 1491780,
+   "sha256": "a6522fe53d15de21130a957d1bf2b8a9a58d4e4e9a12af646645b667a9bb2d17",
+   "serves": [
+    "woman"
+   ],
+   "names_hi": [
+    "औरत"
+   ],
+   "names_en": [
+    "woman"
+   ],
+   "licence": "CC0 1.0 Universal (public domain)",
+   "source": "https://poly.pizza/m/nIItLV9nxS"
+  },
+  {
+   "file": "models/people_f.glb",
+   "bytes": 1530616,
+   "sha256": "a2212729826b718e59e698211ed3951c22459b48733b1ee6a24fac0abf74dca8",
+   "serves": [
+    "man"
+   ],
+   "names_hi": [
+    "आदमी"
+   ],
+   "names_en": [
+    "man"
+   ],
+   "licence": "CC0 1.0 Universal (public domain)",
+   "source": "https://poly.pizza/m/qJ2gsTUBHL"
+  },
+  {
+   "file": "models/vehicles_a.glb",
+   "bytes": 58132,
+   "sha256": "dd0d959f66c058e2afcfc01227f80b83347b5105d324690596a0c0eb6e65fb95",
+   "serves": [
+    "boat"
+   ],
+   "names_hi": [
+    "नाव"
+   ],
+   "names_en": [
+    "boat"
+   ],
+   "licence": "CC0 1.0 Universal (public domain)",
+   "source": "https://poly.pizza/m/BgSZXwmm7k"
+  },
+  {
+   "file": "models/vehicles_b.glb",
+   "bytes": 180512,
+   "sha256": "2ad6705f58bae2acf806eddb28acd9fc2ff6dc65a726575be5c180631b3132d0",
+   "serves": [],
+   "names_hi": [],
+   "names_en": [],
+   "licence": "CC0 1.0 Universal (public domain)",
+   "source": "https://poly.pizza/m/BwwnUrWGmV"
+  },
+  {
+   "file": "models/vehicles_c.glb",
+   "bytes": 214464,
+   "sha256": "797c86a5d558e543a623b7e963982f2c447941d79eeff19ee5ac77a4f02dc8ea",
+   "serves": [],
+   "names_hi": [],
+   "names_en": [],
+   "licence": "CC0 1.0 Universal (public domain)",
+   "source": "https://poly.pizza/m/cIzO4MBPqI"
+  },
+  {
+   "file": "models/vehicles_d.glb",
+   "bytes": 326828,
+   "sha256": "a5d107b5b06f8ca2d8d7e66ae6309f2e1a25cac577c5db8ebb661b3f0ca5ed8f",
+   "serves": [
+    "truck"
+   ],
+   "names_hi": [
+    "ट्रक"
+   ],
+   "names_en": [
+    "truck"
+   ],
+   "licence": "CC0 1.0 Universal (public domain)",
+   "source": "https://poly.pizza/m/cXw6oiFtZ8"
+  },
+  {
+   "file": "models/vehicles_e.glb",
+   "bytes": 273012,
+   "sha256": "9d6b2e33af0d37bf42b2e7af850949f4efd0ddbb9a88077812d152d8b4c1c3eb",
+   "serves": [
+    "car"
+   ],
+   "names_hi": [
+    "गाड़ी"
+   ],
+   "names_en": [
+    "car"
+   ],
+   "licence": "CC0 1.0 Universal (public domain)",
+   "source": "https://poly.pizza/m/qn4grQgHm8"
+  }
+ ]
+}
